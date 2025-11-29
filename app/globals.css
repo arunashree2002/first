@@ -1,0 +1,11 @@
+
+body{
+  margin:0;
+  font-family:Arial;
+  background:#1a0b2e;
+  color:white;
+}
+nav a{color:#c084fc;margin:0 10px;text-decoration:none;}
+nav a:hover{text-shadow:0 0 10px #e879f9;}
+.container{padding:30px;}
+.card{background:#2a0f49;padding:20px;border-radius:10px;box-shadow:0 0 12px #c084fc;}
